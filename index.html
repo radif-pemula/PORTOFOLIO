@@ -4,14 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+
+    <title>My Portfolio | UI/UX Designer</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- NAVIGATION -->
     <header>
-        <h2>MyPortfolio.</h2>
+        <a href="#home" class="logo">Portfolio.</a>
 
         <nav>
             <a href="#home">Home</a>
@@ -22,32 +25,138 @@
     </header>
 
     <main>
-        <section id="home">
-            <p>HELLO, I'M A CREATIVE DESIGNER</p>
-            <h1>Turning Ideas Into Digital Experiences.</h1>
-            <p>I'm a UI/UX Designer who loves creating
-            meaningful and beautiful digital experiences.</p>
 
-            <a href="#projects">Explore My Work</a>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="subtitle">
+                    HELLO, WELCOME TO MY PORTFOLIO!
+                </p>
+
+                <h1>
+                    Creating Digital
+                    <span>Experiences</span>
+                    That Matter.
+                </h1>
+
+                <p class="description">
+                    Hi! I'm a UI/UX Designer who loves
+                    creating beautiful, meaningful,
+                    and user-friendly digital experiences.
+                </p>
+
+                <a href="#projects" class="button">
+                    Explore My Work ↗
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="circle"></div>
+                <div class="hero-card">
+                    <span>MY CREATIVE SPACE</span>
+                    <h2>Design.</h2>
+                    <h2>Explore.</h2>
+                    <h2>Create.</h2>
+                    <p>Turning ideas into experiences.</p>
+                </div>
+            </div>
+
         </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Welcome to my personal portfolio.</p>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+
+            <p class="subtitle">GET TO KNOW ME</p>
+
+            <h2>About Me.</h2>
+
+            <p>
+                I'm an aspiring UI/UX Designer interested
+                in creating digital products that are
+                visually appealing and easy to use.
+
+                I enjoy exploring design ideas,
+                understanding user needs, and turning
+                them into meaningful experiences.
+            </p>
+
         </section>
 
-        <section id="projects">
-            <h2>My Projects</h2>
-            <h3>Sistem Informasi & Aspirasi</h3>
-            <p>UI/UX Design Project</p>
+        <!-- PROJECT SECTION -->
+        <section id="projects" class="projects">
+
+            <p class="subtitle">MY CREATIVE WORK</p>
+
+            <h2>Featured Projects.</h2>
+
+            <div class="project-card">
+
+                <div class="project-visual">
+                    <div class="visual-box">
+                        <span>01 / UI UX DESIGN</span>
+                        <h3>Sistem Informasi
+                            & Aspirasi</h3>
+                        <p>Student Complaint Platform</p>
+                    </div>
+                </div>
+
+                <div class="project-info">
+
+                    <span>ACADEMIC PROJECT</span>
+
+                    <h3>
+                        Sistem Informasi & Aspirasi
+                    </h3>
+
+                    <p>
+                        A website concept designed to
+                        help students submit complaints
+                        and aspirations to their university.
+                    </p>
+
+                    <a href="#contact">
+                        View Project Details ↗
+                    </a>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="contact">
-            <h2>Let's Connect!</h2>
-            <p>Feel free to contact me.</p>
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact">
+
+            <p class="subtitle">LET'S CONNECT</p>
+
+            <h2>
+                Have a project in mind?
+                Let's talk!
+            </h2>
+
+            <p>
+                I'm always excited to explore new ideas
+                and creative opportunities.
+            </p>
+
+            <a href="mailto:emailkamu@example.com"
+               class="button">
+                Contact Me ↗
+            </a>
+
         </section>
+
     </main>
 
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 My Portfolio. Made with creativity.</p>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
